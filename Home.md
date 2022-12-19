@@ -1,1 +1,3 @@
-Welcome to the X-Asena wiki!
+
+
+[External Plugins](https://github.com/X-Electra/X-Asena/wiki/Plugins)
